@@ -1,7 +1,7 @@
 <div align = "center">
   
    <img src="UntitledDESK copy.webp" alt="WellLiving" width="100%">
-   <img src="gemini-svg.svg" alt="Live Life Love" width="100%">
+   <img src="LIVELIFELOVE.svg" alt="Live Life Love" width="100%">
 
 
 
