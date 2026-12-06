@@ -11,6 +11,6 @@
 
 
 <div align="center">
-  <img src="./banner-text.svg" alt="Live Life Love" width="100%">
+  <img src="gemini-svg.svg" alt="Live Life Love" width="100%">
 </div>
 </div>
