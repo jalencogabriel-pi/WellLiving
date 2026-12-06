@@ -13,9 +13,7 @@ https://www.figma.com/proto/Db5nOYxj32WY9F1OezOWDM/Untitled?node-id=2-2&p=f&t=Vi
 </div>
 
 
-<div align="center">
-  <h1>Well-Living</h1>
-</div>
+
 
 <hr />
 
